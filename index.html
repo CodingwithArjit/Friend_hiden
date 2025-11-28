@@ -1,0 +1,335 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Why Rakshita is a Great Friend</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background: linear-gradient(135deg, #ffafbd, #ffc3a0);
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            padding: 20px;
+        }
+
+        .container {
+            background-color: rgba(255, 255, 255, 0.9);
+            border-radius: 20px;
+            box-shadow: 0 10px 30px rgba(0, 0, 0, 0.2);
+            width: 100%;
+            max-width: 800px;
+            padding: 40px;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .header {
+            text-align: center;
+            margin-bottom: 40px;
+            position: relative;
+        }
+
+        h1 {
+            color: #ff6b6b;
+            font-size: 2.5rem;
+            margin-bottom: 10px;
+            text-shadow: 2px 2px 4px rgba(0, 0, 0, 0.1);
+        }
+
+        .subtitle {
+            color: #5a5a5a;
+            font-size: 1.2rem;
+        }
+
+        .friendship-list {
+            list-style: none;
+            margin: 30px 0;
+        }
+
+        .list-item {
+            padding: 20px;
+            margin-bottom: 15px;
+            border-radius: 12px;
+            display: flex;
+            align-items: center;
+            transition: transform 0.3s ease;
+            position: relative;
+            overflow: hidden;
+        }
+
+        .list-item:nth-child(odd) {
+            background-color: #fff5f5;
+            border-left: 5px solid #ff6b6b;
+        }
+
+        .list-item:nth-child(even) {
+            background-color: #f0f8ff;
+            border-left: 5px solid #4d96ff;
+        }
+
+        .list-item:hover {
+            transform: translateX(10px);
+        }
+
+        .custom-bullet {
+            width: 40px;
+            height: 40px;
+            border-radius: 50%;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            margin-right: 20px;
+            flex-shrink: 0;
+            font-weight: bold;
+            color: white;
+            box-shadow: 0 3px 6px rgba(0, 0, 0, 0.1);
+        }
+
+        .list-item:nth-child(odd) .custom-bullet {
+            background-color: #ff6b6b;
+        }
+
+        .list-item:nth-child(even) .custom-bullet {
+            background-color: #4d96ff;
+        }
+
+        .item-text {
+            font-size: 1.1rem;
+            color: #333;
+            flex-grow: 1;
+        }
+
+        .reveal-btn {
+            background-color: #ffcc5c;
+            border: none;
+            border-radius: 50px;
+            padding: 10px 20px;
+            color: #333;
+            font-weight: bold;
+            cursor: pointer;
+            transition: all 0.3s ease;
+            box-shadow: 0 3px 6px rgba(0, 0, 0, 0.1);
+        }
+
+        .reveal-btn:hover {
+            background-color: #ffb142;
+            transform: scale(1.05);
+        }
+
+        .reveal-content {
+            max-height: 0;
+            overflow: hidden;
+            transition: max-height 0.5s ease;
+            background-color: rgba(255, 255, 255, 0.7);
+            border-radius: 10px;
+            margin-top: 10px;
+            padding: 0 15px;
+        }
+
+        .reveal-content.active {
+            max-height: 200px;
+            padding: 15px;
+        }
+
+        .special-message {
+            background-color: #ff6b6b;
+            color: white;
+            padding: 20px;
+            border-radius: 12px;
+            text-align: center;
+            margin-top: 30px;
+            display: none;
+            animation: fadeIn 1s ease;
+        }
+
+        .signature {
+            text-align: right;
+            margin-top: 30px;
+            font-style: italic;
+            color: #5a5a5a;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; }
+            to { opacity: 1; }
+        }
+
+        @keyframes confetti {
+            0% { transform: translateY(0) rotate(0); opacity: 1; }
+            100% { transform: translateY(100vh) rotate(360deg); opacity: 0; }
+        }
+
+        .confetti {
+            position: fixed;
+            width: 10px;
+            height: 10px;
+            background-color: #ff6b6b;
+            opacity: 0;
+        }
+
+        @media (max-width: 600px) {
+            .container {
+                padding: 20px;
+            }
+            
+            h1 {
+                font-size: 2rem;
+            }
+            
+            .list-item {
+                flex-direction: column;
+                text-align: center;
+            }
+            
+            .custom-bullet {
+                margin-right: 0;
+                margin-bottom: 10px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>Why Rakshita is a Great Friend</h1>
+            <p class="subtitle">From your friend Arjit with </p>
+        </div>
+        
+        <ul class="friendship-list">
+            <li class="list-item">
+                <div class="custom-bullet">1</div>
+                <div class="item-text">You're always there when I need someone to talk to</div>
+                <button class="reveal-btn">Click Me!</button>
+                <div class="reveal-content">
+                    <p>Remember that time I was feeling really down and you stayed up until 2 AM just listening to me? That meant the world to me!</p>
+                </div>
+            </li>
+            
+            <li class="list-item">
+                <div class="custom-bullet">2</div>
+                <div class="item-text">You have the most amazing sense of humor</div>
+                <button class="reveal-btn">Click Me!</button>
+                <div class="reveal-content">
+                    <p>Your laugh is contagious! Even on my worst days, you know exactly how to make me smile.</p>
+                </div>
+            </li>
+            
+            <li class="list-item">
+                <div class="custom-bullet">3</div>
+                <div class="item-text">You're incredibly supportive of my dreams</div>
+                <button class="reveal-btn">Click Me!</button>
+                <div class="reveal-content">
+                    <p>When I told you about my crazy business idea, you didn't laugh. You helped me research and even became my first investor!</p>
+                </div>
+            </li>
+            
+            <li class="list-item">
+                <div class="custom-bullet">4</div>
+                <div class="item-text">You remember the little things that matter</div>
+                <button class="reveal-btn">Click Me!</button>
+                <div class="reveal-content">
+                    <p>You remembered my favorite coffee order, the name of my childhood pet, and even the anniversary of my first job. That attention to detail shows how much you care.</p>
+                </div>
+            </li>
+            
+            <li class="list-item">
+                <div class="custom-bullet">5</div>
+                <div class="item-text">You're honest even when it's difficult</div>
+                <button class="reveal-btn">Click Me!</button>
+                <div class="reveal-content">
+                    <p>You're the only person I trust to tell me when I'm wrong or making a mistake. That kind of honesty is rare and precious.</p>
+                </div>
+            </li>
+            
+            <li class="list-item">
+                <div class="custom-bullet">6</div>
+                <div class="item-text">You make ordinary moments extraordinary</div>
+                <button class="reveal-btn">Click Me!</button>
+                <div class="reveal-content">
+                    <p>Even a simple grocery run turns into an adventure with you. You find joy in the smallest things!</p>
+                </div>
+            </li>
+        </ul>
+        
+        <div class="special-message" id="specialMessage">
+            <h2>Hey Rakshita!</h2>
+            <p>I created this just for you to remind you how amazing you are. Thanks for being such an incredible friend!</p>
+            <p>Your friendship means the world to me. ❤️</p>
+        </div>
+        
+        <!-- <p class="signature">- With love, Arjit</p> -->
+    </div>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', function() {
+            const buttons = document.querySelectorAll('.reveal-btn');
+            const specialMessage = document.getElementById('specialMessage');
+            let clickCount = 0;
+            
+            buttons.forEach(button => {
+                button.addEventListener('click', function() {
+                    const content = this.nextElementSibling;
+                    
+                    // Toggle the active class to show/hide content
+                    content.classList.toggle('active');
+                    
+                    // Change button text
+                    if (content.classList.contains('active')) {
+                        this.textContent = 'Hide';
+                    } else {
+                        this.textContent = 'Click Me!';
+                    }
+                    
+                    // Count clicks and show special message after 3 clicks
+                    clickCount++;
+                    if (clickCount === 3) {
+                        specialMessage.style.display = 'block';
+                    }
+                    
+                    // Create confetti effect after 5 clicks
+                    if (clickCount === 5) {
+                        createConfetti();
+                    }
+                });
+            });
+            
+            function createConfetti() {
+                const colors = ['#ff6b6b', '#4d96ff', '#ffcc5c', '#6bcf7f', '#9d65c9'];
+                
+                for (let i = 0; i < 100; i++) {
+                    const confetti = document.createElement('div');
+                    confetti.className = 'confetti';
+                    confetti.style.backgroundColor = colors[Math.floor(Math.random() * colors.length)];
+                    confetti.style.left = Math.random() * 100 + 'vw';
+                    confetti.style.top = '-10px';
+                    confetti.style.width = Math.random() * 10 + 5 + 'px';
+                    confetti.style.height = Math.random() * 10 + 5 + 'px';
+                    
+                    document.body.appendChild(confetti);
+                    
+                    const animation = confetti.animate([
+                        { transform: 'translateY(0) rotate(0)', opacity: 1 },
+                        { transform: `translateY(${100 + Math.random() * 20}vh) rotate(${360 + Math.random() * 360}deg)`, opacity: 0 }
+                    ], {
+                        duration: 2000 + Math.random() * 3000,
+                        easing: 'cubic-bezier(0.1, 0.8, 0.2, 1)'
+                    });
+                    
+                    animation.onfinish = () => {
+                        confetti.remove();
+                    };
+                }
+            }
+        });
+    </script>
+</body>
+</html>
